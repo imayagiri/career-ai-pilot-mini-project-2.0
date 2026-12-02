@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerPilot AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">✦ CareerPilot <span>AI</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#careers">Careers</a>
+        <a href="#about">About</a>
+    </nav>
+    <button class="nav-btn" onclick="document.getElementById('explore').scrollIntoView({behavior:'smooth'})">Get Started ↗</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">✦ YOUR FUTURE STARTS HERE</span>
+        <h1>Discover Your<br><span>Dream Career.</span></h1>
+        <p>Explore your skills, discover exciting career opportunities and create a roadmap to achieve your professional goals with CareerPilot AI.</p>
+        <button class="primary" id="explore">Explore Careers ↗</button>
+        <button class="secondary" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">Learn More</button>
+    </div>
+    <div class="hero-art">
+        <div class="circle">
+            <div class="brain">✧</div>
+            <span class="bubble b1">AI</span>
+            <span class="bubble b2">Skills</span>
+            <span class="bubble b3">Career</span>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div><h2>50+</h2><p>Career Options</p></div>
+    <div><h2>100+</h2><p>Technical Skills</p></div>
+    <div><h2>24/7</h2><p>Career Guidance</p></div>
+    <div><h2>∞</h2><p>New Possibilities</p></div>
+</section>
+
+<section class="section" id="features">
+    <span class="tag">WHAT WE OFFER</span>
+    <h2>Everything You Need to<br><span>Build Your Future</span></h2>
+    <p class="sub">Smart tools to help you make better career decisions.</p>
+
+    <div class="features">
+        <div class="feature">
+            <div class="icon">✧</div>
+            <h3>AI Skill Matcher</h3>
+            <p>Discover career paths that match your existing technical skills.</p>
+        </div>
+        <div class="feature">
+            <div class="icon">◎</div>
+            <h3>Career Explorer</h3>
+            <p>Explore different career options and their required skills.</p>
+        </div>
+        <div class="feature">
+            <div class="icon">▤</div>
+            <h3>Resume Analyzer</h3>
+            <p>Check your resume keywords and get improvement suggestions.</p>
+        </div>
+        <div class="feature">
+            <div class="icon">↗</div>
+            <h3>Skill Gap Analysis</h3>
+            <p>Identify the skills you need to learn for your dream career.</p>
+        </div>
+        <div class="feature">
+            <div class="icon">☷</div>
+            <h3>Learning Roadmap</h3>
+            <p>Follow a structured path to develop your professional skills.</p>
+        </div>
+        <div class="feature">
+            <div class="icon">◈</div>
+            <h3>Career Insights</h3>
+            <p>Understand career opportunities and plan your next move.</p>
+        </div>
+    </div>
+</section>
+
+<section class="career-section" id="careers">
+    <span class="tag">FIND YOUR DIRECTION</span>
+    <h2>Explore Popular <span>Careers</span></h2>
+    <p class="sub">Choose a career and discover its required skills.</p>
+    <div class="career-grid" id="careerGrid"></div>
+</section>
+
+<section class="matcher" id="matcher">
+    <span class="tag">INTERACTIVE CAREER TOOL</span>
+    <h2>Find Your <span>Career Match</span></h2>
+    <p class="sub">Select your skills to discover matching career paths.</p>
+    <div class="tool">
+        <div>
+            <h3>Select Your Skills</h3>
+            <div id="skills"></div>
+            <button class="primary" onclick="findMatch()">Find My Career ↗</button>
+        </div>
+        <div>
+            <h3>Your Career Matches</h3>
+            <div id="results">Your results will appear here.</div>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div>
+        <span class="tag">ABOUT CAREERPILOT</span>
+        <h2>Your Skills.<br><span>Your Future.</span></h2>
+        <p>CareerPilot AI is a career exploration platform designed to help students understand their strengths, discover professional opportunities and build a clear learning path.</p>
+        <button class="primary" onclick="document.getElementById('matcher').scrollIntoView({behavior:'smooth'})">Start Exploring ↗</button>
+    </div>
+    <div class="about-art">🚀</div>
+</section>
+
+<footer>
+    <h3>✦ CareerPilot <span>AI</span></h3>
+    <p>Discover your potential. Design your future.</p>
+    <small>© 2026 CareerPilot AI. All rights reserved.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
